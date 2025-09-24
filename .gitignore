@@ -1,0 +1,73 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Билды/дистрибутивы
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Зависимости менеджеров
+# Pipenv
+Pipfile.lock
+# Poetry (опционально можно хранить lock-файл, но чаще игнорят)
+poetry.lock
+
+# Кэш/отчёты
+.cache/
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+.pyre/
+.tox/
+pytestdebug.log
+
+# Логи и временные файлы
+logs/
+*.log
+*.tmp
+*.temp
+
+# Настройки/секреты
+.env
+.env.*
+*.env
+*.secret
+secrets.*
+*.pem
+*.key
+*.crt
+
+# IDE/редакторы
+# VS Code
+.vscode/
+# PyCharm / IntelliJ
+.idea/
+# JetBrains
+*.iml
+
+# Система
+.DS_Store
+Thumbs.db
+
+# Докеры/контейнеры (если используете)
+docker-data/
+*.pid
+
+# Jupyter (на всякий случай)
+.ipynb_checkpoints/
+*.ipynb
